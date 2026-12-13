@@ -1,0 +1,8 @@
+venv/
+.git_backup/
+node_modules/
+__pycache__/
+.cache/
+*.pyc
+.env
+data/

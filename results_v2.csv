@@ -1,0 +1,19 @@
+Protocol,Features,Model,Accuracy (%),F1
+Random split,Hand only,Random Forest,97.1,0.953
+Random split,Hand only,SVM,94.2,0.916
+Random split,Hand only,Neural Network (MLP),94.2,0.916
+Random split,Expression only,Random Forest,68.9,0.656
+Random split,Expression only,SVM,73.8,0.758
+Random split,Expression only,Neural Network (MLP),67.0,0.683
+Random split,Hand + Expression,Random Forest,99.0,0.984
+Random split,Hand + Expression,SVM,98.1,0.978
+Random split,Hand + Expression,Neural Network (MLP),97.1,0.953
+Unseen sessions,Hand only,Random Forest,64.1,0.388
+Unseen sessions,Hand only,SVM,62.1,0.411
+Unseen sessions,Hand only,Neural Network (MLP),62.1,0.446
+Unseen sessions,Expression only,Random Forest,25.2,0.137
+Unseen sessions,Expression only,SVM,22.3,0.124
+Unseen sessions,Expression only,Neural Network (MLP),26.2,0.147
+Unseen sessions,Hand + Expression,Random Forest,63.1,0.381
+Unseen sessions,Hand + Expression,SVM,61.2,0.404
+Unseen sessions,Hand + Expression,Neural Network (MLP),62.1,0.441

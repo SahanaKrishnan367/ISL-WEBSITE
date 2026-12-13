@@ -1,0 +1,13 @@
+word,videos,hand,expression,hand+expr,gain,null95,expr_beats_chance
+beautiful,8,0.5,0.5,0.5,0.0,0.5,False
+blind,8,0.5,0.5,0.5,0.0,0.5,False
+deaf,8,0.5,0.5,0.5,0.0,0.5,False
+good evening,21,0.62,0.51,0.62,0.0,0.5,True
+good night,21,0.57,0.52,0.54,-0.03,0.52,False
+happy,21,0.79,0.59,0.74,-0.05,0.51,True
+loud,21,0.98,0.54,0.98,0.0,0.51,True
+pleased,21,0.62,0.5,0.6,-0.02,0.51,False
+quiet,21,0.79,0.51,0.79,0.0,0.52,False
+sad,8,0.5,0.5,0.5,0.0,0.5,False
+thank you,21,0.8,0.5,0.68,-0.12,0.52,False
+ugly,8,0.5,0.5,0.5,0.0,0.5,False
